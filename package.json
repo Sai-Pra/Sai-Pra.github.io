@@ -7,6 +7,6 @@
     "fetch-calendar": "node scripts/fetch-calendar.mjs"
   },
   "dependencies": {
-    "node-ical": "^0.20.1"
+    "node-ical": "^0.20.0"
   }
 }
